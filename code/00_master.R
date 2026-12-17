@@ -685,7 +685,7 @@ g1 <- ggplot(f1, aes(h, b, colour = sign, fill = sign)) + geom_hline(yintercept 
 ggsave(file.path(OUT, "Fig1_irf_all_indexes.png"), g1, width = 7, height = 5.5, dpi = 300)
 
 ## Fig 2: specification curve, wild bootstrap 90% CIs, colour = wild p < .05
-DLAB <- c(all = "All countries (main design)", dep = "Legacy subsample (ex post)")
+DLAB <- c(all = "All countries (main design)", dep = "Volatile-exporter subsample (ex post)")
 sc2 <- copy(sc)[, design_lab := factor(DLAB[design], levels = DLAB)][order(design_lab, diff)][, rank := seq_len(.N), by = design_lab]
 sc2[, cls := fifelse(p_diff < .05 & diff > 0, "Bust > boom, wild p < 0.05", fifelse(p_diff < .05 & diff < 0, "Boom > bust, wild p < 0.05", "Wild p >= 0.05"))]
 g2 <- ggplot(sc2, aes(rank, diff, colour = cls)) + geom_hline(yintercept = 0, linewidth = .3) +
