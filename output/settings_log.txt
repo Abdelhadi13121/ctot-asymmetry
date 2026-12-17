@@ -1,0 +1,63 @@
+SE check (fast vs sandwich), diff at h=2, xm_gdp_fw, ALL: 
+  year     fast 0.69968  sandwich 0.69968 
+  country  fast 0.45362  sandwich 0.45362 
+  twoway   fast 0.66085  sandwich 0.66085 
+  dk       fast 0.52591  sandwich 0.52591 
+Run started 2026-12-16 18:32:57 | seed 20261213 | B=999 | B_SC=199 | B_MC=199 | R_MC=500 | winsor 0.010 | DK lag 3 
+Shock scale sd(100*dlog CToT), full panel: xm_gdp_fw=3.260  xm_gdp_rw=3.905  xm_fw=11.470  xm_rw=13.052 
+Innovation scale: 3.162 3.761 10.961 12.321 | orthogonalised scale: 3.332 3.975 11.582 13.019 
+Legacy DEP set: 45 countries | within-country AR(1) of shocks: xm_gdp_fw=-0.009 xm_gdp_rw=-0.009 xm_fw=0.008 xm_rw=0.007 
+T1 written. Bust-side variation in top 1% of country-years: 0.62 0.70 0.31 0.30 
+T2: ALL wild p<.05 at 0 of 24 horizon cells; joint p (ALL) = 0.438, 0.880, 0.527, 0.894 | legacy DEP xm_gdp_rw joint p = 0.222 
+CD without year FE: 145.4, 101.2 | with year FE: -3.38, -1.83 | iid null after FE: -4.77, -4.58 
+T3: 1728 specifications (B=199 each) | wild p<.05: bust>boom 8, boom>bust 16 | 90% CI excludes legacy diff (same h): 20.8% of all, 26.9% of ALL design 
+T3: share of ALL-design 90% CIs excluding the legacy diff, by h: h0 0.7%, h1 9.0%, h2 55.6%, h3 45.8%, h4 29.9%, h5 20.1% | CI excludes zero but wild p >= .05: 60 cells 
+T4: read from cache T4_cache_v3_R500_B199_seed20261213.rds 
+T4 size (R=500): wild by year at 5%, ALL xm_gdp_fw h=0..5: 0.036 0.052 0.054 0.046 0.050 0.044 | ALL xm_fw: 0.046 0.050 0.062 0.054 0.054 0.058 | DEP xm_gdp_rw: 0.050 0.054 0.052 0.040 0.054 0.056 | joint: xm_gdp_fw all 0.048, xm_fw all 0.048, xm_gdp_rw dep 0.058 
+T5 power: MDE80 (ALL) by h: 1.21 1.70 1.92 2.31 2.96 3.79 | legacy diff by h: 0.04 0.30 1.30 1.36 0.84 0.89 
+T6a placebos (wild): t-2 bust p by index = 0.017 0.117 0.006 0.008 | rejections at 5%: 20 of 88 tests 
+T6b: 432 cells; wild p<.05: 2 (bust>boom 0, boom>bust 2); joint p<.05 in 0 of 72 paths (B=999) 
+T7 non-commodity (wild): bust significant 4 of 48, boom 0, difference 0; joint p<.05 in 0 of 8 paths 
+T8 written. Event overlap: decline xm fixed=245 rolling=297 common=128 | decline xm_gdp fixed=37 rolling=35 common=18 | rise xm fixed=282 rolling=279 common=125 | rise xm_gdp fixed=34 rolling=44 common=13 
+T10: episode countries (xm_gdp fixed, 10% falls): 22: AGO ARE AZE BHS BRN COG DZA GAB IRN IRQ KAZ KWT LBR LBY NGA NOR OMN QAT SAU TTO TUV VEN 
+T10c episode asymmetry test, size at 5% (h=4): permutation ctot_xm_gdp_fw 0.10 separate: 0.050 (R=200) | permutation ctot_xm_gdp_fw 0.10 joint: 0.107 (R=197) | permutation ctot_xm_gdp_rw 0.10 separate: 0.070 (R=200) | permutation ctot_xm_gdp_rw 0.10 joint: 0.106 (R=198) | permutation ctot_xm_fw 0.30 separate: 0.030 (R=199) | permutation ctot_xm_fw 0.30 joint: 0.067 (R=195) | permutation ctot_xm_rw 0.30 separate: 0.035 (R=200) | permutation ctot_xm_rw 0.30 joint: 0.055 (R=200) | circular shift ctot_xm_gdp_fw 0.10 separate: 0.026 (R=39) | circular shift ctot_xm_gdp_fw 0.10 joint: 0.103 (R=39) | circular shift ctot_xm_gdp_rw 0.10 separate: 0.000 (R=39) | circular shift ctot_xm_gdp_rw 0.10 joint: 0.000 (R=39) | circular shift ctot_xm_fw 0.30 separate: 0.000 (R=39) | circular shift ctot_xm_fw 0.30 joint: 0.026 (R=39) | circular shift ctot_xm_rw 0.30 separate: 0.026 (R=39) | circular shift ctot_xm_rw 0.30 joint: 0.077 (R=39) 
+T11 size LP (cut 2 sd): large-change asymmetry p<.05 in 0 of 24 cells (positive 0); small 0 of 24 
+T9 (wild B=199): legacy DEP xm_gdp rolling h=2: diff [1.05, 2.00], wild p [0.015, 0.126] | legacy DEP xm_gdp rolling h=3: diff [1.13, 2.36], wild p [0.020, 0.156] | main ALL xm_gdp fixed h=2: diff [-0.26, 0.23], wild p [0.719, 1.000] | main ALL xm_gdp fixed h=3: diff [-0.52, -0.11], wild p [0.623, 0.930] 
+N/G/T by exhibit: 
+  T2   N 1728-7776 | G 45-179 | T 43-48 
+  T3   N 965-7776 | G 39-179 | T 30-48 
+  T6a  N 7086-7620 | G 179-179 | T 44-47 
+  T6b  N 5136-7776 | G 178-179 | T 30-48 
+  T7   N 1637-7490 | G 44-179 | T 42-47 
+  T8   N 1148-5873 | G 170-179 | T 31-38 
+  T9   N 1773-7411 | G 44-178 | T 45-46 
+Run finished 2026-12-16 19:51:15 | elapsed 78.3 min 
+R version 4.3.3 (2024-02-29)
+Platform: x86_64-pc-linux-gnu (64-bit)
+Running under: Ubuntu 24.04.5 LTS
+
+Matrix products: default
+BLAS:   /usr/lib/x86_64-linux-gnu/openblas-pthread/libblas.so.3 
+LAPACK: /usr/lib/x86_64-linux-gnu/openblas-pthread/libopenblasp-r0.3.26.so;  LAPACK version 3.12.0
+
+locale:
+[1] C
+
+time zone: Africa/Algiers
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] ggplot2_3.4.4      sandwich_3.1-0     data.table_1.14.10
+
+loaded via a namespace (and not attached):
+ [1] vctrs_0.6.5       cli_3.6.2         rlang_1.1.3       generics_0.1.3   
+ [5] textshaping_0.3.7 labeling_0.4.3    zoo_1.8-12        glue_1.7.0       
+ [9] colorspace_2.1-0  ragg_1.2.7        scales_1.3.0      fansi_1.0.5      
+[13] grid_4.3.3        munsell_0.5.0     tibble_3.2.1      lifecycle_1.0.4  
+[17] compiler_4.3.3    dplyr_1.1.4       pkgconfig_2.0.3   farver_2.1.1     
+[21] systemfonts_1.0.5 lattice_0.22-5    R6_2.5.1          tidyselect_1.2.0 
+[25] utf8_1.2.4        pillar_1.9.0      magrittr_2.0.3    tools_4.3.3      
+[29] withr_2.5.0       gtable_0.3.4     

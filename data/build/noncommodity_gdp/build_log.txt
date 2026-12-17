@@ -1,0 +1,14 @@
+File: Download-GDPconstant-USD-countries.xlsx | title row: GDP/breakdown at constant 2020 prices in US Dollars (all countries)
+Years in file: 1970-2024; rows: 3674; areas: 220
+Areas: 220; mapped cleanly: 210 (+ TZA built from 835+836); dropped: 10 before TZA sum (8 former states + 2 TZA components)
+  dropped: 200 Czechoslovakia (Former) -> no ISO3 (former state / aggregate)
+  dropped: 230 Ethiopia (Former) -> no ISO3 (former state / aggregate)
+  dropped: 530 Former Netherlands Antilles -> no ISO3 (former state / aggregate)
+  dropped: 736 Sudan (Former) -> no ISO3 (former state / aggregate)
+  dropped: 835 U.R. of Tanzania: Mainland -> no ISO3 (former state / aggregate)
+  dropped: 810 USSR (Former) -> no ISO3 (former state / aggregate)
+  dropped: 886 Yemen Arab Republic (Former) -> no ISO3 (former state / aggregate)
+  dropped: 720 Yemen Democratic (Former) -> no ISO3 (former state / aggregate)
+  dropped: 890 Yugoslavia (Former) -> no ISO3 (former state / aggregate)
+  dropped: 836 Zanzibar -> no ISO3 (former state / aggregate)
+TZA built as Mainland(835) + Zanzibar(836): non-missing TVA years 1990-2023

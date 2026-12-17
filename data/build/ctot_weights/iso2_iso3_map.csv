@@ -1,0 +1,183 @@
+ref_area,area_name,iso3
+AE,United Arab Emirates,ARE
+AF,Afghanistan,AFG
+AG,Antigua and Barbuda,ATG
+AL,Albania,ALB
+AM,Armenia,ARM
+AO,Angola,AGO
+AR,Argentina,ARG
+AT,Austria,AUT
+AU,Australia,AUS
+AZ,Azerbaijan,AZE
+BA,Bosnia and Herzegovina,BIH
+BB,Barbados,BRB
+BD,Bangladesh,BGD
+BE,Belgium,BEL
+BF,Burkina Faso,BFA
+BG,Bulgaria,BGR
+BH,Bahrain,BHR
+BI,Burundi,BDI
+BJ,Benin,BEN
+BN,Brunei Darussalam,BRN
+BO,Bolivia,BOL
+BR,Brazil,BRA
+BS,Bahamas,BHS
+BT,Bhutan,BTN
+BW,Botswana,BWA
+BY,Belarus,BLR
+BZ,Belize,BLZ
+CA,Canada,CAN
+CD,"Congo, the Democratic Republic of the",COD
+CF,Central African Republic,CAF
+CG,Congo,COG
+CH,Switzerland,CHE
+CI,Cote d`Ivoire,CIV
+CL,Chile,CHL
+CM,Cameroon,CMR
+CN,China,CHN
+CO,Colombia,COL
+CR,Costa Rica,CRI
+CV,Cabo Verde,CPV
+CY,Cyprus,CYP
+CZ,Czech Republic,CZE
+DE,Germany,DEU
+DJ,Djibouti,DJI
+DK,Denmark,DNK
+DM,Dominica,DMA
+DO,Dominican Republic,DOM
+DZ,Algeria,DZA
+EC,Ecuador,ECU
+EE,Estonia,EST
+EG,Egypt,EGY
+ER,Eritrea,ERI
+ES,Spain,ESP
+ET,Ethiopia,ETH
+FI,Finland,FIN
+FJ,Fiji,FJI
+FR,France,FRA
+GA,Gabon,GAB
+GB,United Kingdom,GBR
+GD,Grenada,GRD
+GE,Georgia,GEO
+GH,Ghana,GHA
+GM,Gambia,GMB
+GN,Guinea,GIN
+GQ,Equatorial Guinea,GNQ
+GR,Greece,GRC
+GT,Guatemala,GTM
+GW,Guinea-Bissau,GNB
+GY,Guyana,GUY
+HK,"Hong Kong, China",HKG
+HN,Honduras,HND
+HR,Croatia,HRV
+HT,Haiti,HTI
+HU,Hungary,HUN
+ID,Indonesia,IDN
+IE,Ireland,IRL
+IL,Israel,ISR
+IN,India,IND
+IQ,Iraq,IRQ
+IR,"Iran, Islamic Republic of",IRN
+IS,Iceland,ISL
+IT,Italy,ITA
+JM,Jamaica,JAM
+JO,Jordan,JOR
+JP,Japan,JPN
+KE,Kenya,KEN
+KG,Kyrgyzstan,KGZ
+KH,Cambodia,KHM
+KI,Kiribati,KIR
+KM,Comoros,COM
+KN,Saint Kitts and Nevis,KNA
+KR,"Korea, Republic of",KOR
+KW,Kuwait,KWT
+KZ,Kazakhstan,KAZ
+LA,Lao People`s Democratic Republic,LAO
+LB,Lebanon,LBN
+LC,Saint Lucia,LCA
+LK,Sri Lanka,LKA
+LR,Liberia,LBR
+LS,Lesotho,LSO
+LT,Lithuania,LTU
+LU,Luxembourg,LUX
+LV,Latvia,LVA
+LY,Libya,LBY
+MA,Morocco,MAR
+MD,"Moldova, Republic of",MDA
+ME,Montenegro,MNE
+MG,Madagascar,MDG
+MK,"North Macedonia, Republic of",MKD
+ML,Mali,MLI
+MM,Myanmar,MMR
+MN,Mongolia,MNG
+MR,Mauritania,MRT
+MT,Malta,MLT
+MU,Mauritius,MUS
+MV,Maldives,MDV
+MW,Malawi,MWI
+MX,Mexico,MEX
+MY,Malaysia,MYS
+MZ,Mozambique,MOZ
+NA,Namibia,NAM
+NE,Niger,NER
+NG,Nigeria,NGA
+NI,Nicaragua,NIC
+NL,Netherlands,NLD
+NO,Norway,NOR
+NP,Nepal,NPL
+NZ,New Zealand,NZL
+OM,Oman,OMN
+PA,Panama,PAN
+PE,Peru,PER
+PG,Papua New Guinea,PNG
+PH,Philippines,PHL
+PK,Pakistan,PAK
+PL,Poland,POL
+PT,Portugal,PRT
+PY,Paraguay,PRY
+QA,Qatar,QAT
+RO,Romania,ROU
+RS,Serbia,SRB
+RU,Russian Federation,RUS
+RW,Rwanda,RWA
+SA,Saudi Arabia,SAU
+SB,Solomon Islands,SLB
+SC,Seychelles,SYC
+SD,Sudan,SDN
+SE,Sweden,SWE
+SG,Singapore,SGP
+SI,Slovenia,SVN
+SK,Slovakia,SVK
+SL,Sierra Leone,SLE
+SN,Senegal,SEN
+SR,Suriname,SUR
+ST,Sao Tome and Principe,STP
+SV,El Salvador,SLV
+SY,Syrian Arab Republic,SYR
+SZ,Eswatini,SWZ
+TD,Chad,TCD
+TG,Togo,TGO
+TH,Thailand,THA
+TJ,Tajikistan,TJK
+TL,Timor-Leste,TLS
+TM,Turkmenistan,TKM
+TN,Tunisia,TUN
+TO,Tonga,TON
+TR,Turkey,TUR
+TT,Trinidad and Tobago,TTO
+TV,Tuvalu,TUV
+TZ,"Tanzania, United Republic of",TZA
+UA,Ukraine,UKR
+UG,Uganda,UGA
+US,United States,USA
+UY,Uruguay,URY
+UZ,Uzbekistan,UZB
+VC,Saint Vincent and the Grenadines,VCT
+VE,"Venezuela, Bolivarian Republic",VEN
+VN,Viet Nam,VNM
+VU,Vanuatu,VUT
+WS,Samoa,WSM
+YE,Yemen,YEM
+ZA,South Africa,ZAF
+ZM,Zambia,ZMB
+ZW,Zimbabwe,ZWE

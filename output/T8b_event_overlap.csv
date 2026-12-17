@@ -1,0 +1,5 @@
+episode,index,events_fixed,events_rolling,common
+decline,xm,245,297,128
+decline,xm_gdp,37,35,18
+rise,xm,282,279,125
+rise,xm_gdp,34,44,13

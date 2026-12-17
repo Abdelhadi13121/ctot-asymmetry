@@ -1,0 +1,9 @@
+series_code,url,http_status
+A.GQ.xm.H_FW_IX,https://api.db.nomics.world/v22/series/IMF/PCTOT/A.GQ.xm.H_FW_IX?observations=1,404
+A.GQ.xm.H_RW_IX,https://api.db.nomics.world/v22/series/IMF/PCTOT/A.GQ.xm.H_RW_IX?observations=1,404
+A.GQ.xm_gdp.H_FW_IX,https://api.db.nomics.world/v22/series/IMF/PCTOT/A.GQ.xm_gdp.H_FW_IX?observations=1,404
+A.GQ.xm_gdp.H_RW_IX,https://api.db.nomics.world/v22/series/IMF/PCTOT/A.GQ.xm_gdp.H_RW_IX?observations=1,404
+A.UZ.xm.H_FW_IX,https://api.db.nomics.world/v22/series/IMF/PCTOT/A.UZ.xm.H_FW_IX?observations=1,404
+A.UZ.xm.H_RW_IX,https://api.db.nomics.world/v22/series/IMF/PCTOT/A.UZ.xm.H_RW_IX?observations=1,404
+A.UZ.xm_gdp.H_FW_IX,https://api.db.nomics.world/v22/series/IMF/PCTOT/A.UZ.xm_gdp.H_FW_IX?observations=1,404
+A.UZ.xm_gdp.H_RW_IX,https://api.db.nomics.world/v22/series/IMF/PCTOT/A.UZ.xm_gdp.H_RW_IX?observations=1,404

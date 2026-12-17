@@ -1,0 +1,10 @@
+Dataset IMF/PCTOT: updated_at=2025-06-28 indexed_at=2025-06-29T08:11:26.288Z nb_series=4320
+Dimension order: FREQ.REF_AREA.INDICATOR.TYPE
+INDICATOR codes: m, m_gdp, x, x_gdp, xm, xm_gdp
+TYPE codes: H_FW_IX=Historical, annual, fixed weights; H_RW_IX=Historical, annual, rolling weights; R_FW_IX=Recent, monthly, fixed weights; R_RW_IX=Recent, monthly, rolling weights
+Series listed: 4320 (num_found=4320)
+REF_AREA codes in metadata: 182; with at least one series: 180
+Indicators requested: xm, xm_gdp
+Calls: 728; 200: 720; 404: 8; other failures: 0
+REF_AREA codes without ISO3 (treated as aggregates, dropped): none
+CTOT countries not in Kanzig panel (non-sovereign, not merged): HKG

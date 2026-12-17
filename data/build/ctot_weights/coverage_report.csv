@@ -1,0 +1,9 @@
+series,indicator,weighting,type_code,n_obs,n_countries,first_year,last_year,file,n_countries_oil_exporters
+ctot_xm_fw,xm,fixed,H_FW_IX,8391,180,1975,2024,ctot_both_weights.csv,
+ctot_xm_rw,xm,rolling_3y,H_RW_IX,8391,180,1975,2024,ctot_both_weights.csv,
+ctot_xm_gdp_fw,xm_gdp,fixed,H_FW_IX,8391,180,1975,2024,ctot_both_weights.csv,
+ctot_xm_gdp_rw,xm_gdp,rolling_3y,H_RW_IX,8391,180,1975,2024,ctot_both_weights.csv,
+ctot_xm_rw,,,,8341,179,1975,2024,panel_ctot_weights_1975_2024.csv,30
+ctot_xm_gdp_rw,,,,8341,179,1975,2024,panel_ctot_weights_1975_2024.csv,30
+ctot_xm_fw,,,,8341,179,1975,2024,panel_ctot_weights_1975_2024.csv,30
+ctot_xm_gdp_fw,,,,8341,179,1975,2024,panel_ctot_weights_1975_2024.csv,30

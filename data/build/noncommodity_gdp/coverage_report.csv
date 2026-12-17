@@ -1,0 +1,20 @@
+variable,n_obs,n_countries,first_year,last_year
+gdp,10669,211,1970,2023
+tva,10669,211,1970,2023
+agr_ab,10542,208,1970,2023
+mmu_ce,10669,211,1970,2023
+manuf_d,10626,211,1970,2023
+mining_util,10626,211,1970,2023
+noncommodity_va,10499,208,1970,2023
+nonresource_va,10626,211,1970,2023
+g_gdp,10458,211,1971,2023
+g_noncommodity_va,10276,208,1971,2023
+g_nonresource_va,10415,211,1971,2023
+commodity_share,10499,208,1970,2023
+flag_missing_components (=1),895,37,1970,2023
+flag_missing_gdp (=1),725,33,1970,2007
+flag_noncommodity_nonpos (=1),12,2,1970,2003
+flag_nonresource_nonpos (=1),0,0,,
+flag_mining_util_neg (=1),288,16,1970,2023
+flag_share_out_of_range (=1),24,4,1970,2022
+flag_any (=1),1195,54,1970,2023

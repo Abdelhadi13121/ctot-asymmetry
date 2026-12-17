@@ -1,0 +1,12 @@
+item,value
+countries in panel,193
+countries with any xm_gdp_fw change,179
+years,1976-2024
+countries with growth and xm_gdp_fw change,179
+country-years (analysis sample),7950
+countries never observing trade openness (analysis sample),13
+analysis country-years without lagged inflation or openness,1899
+countries with non-commodity VA growth,179
+country-years with non-commodity VA growth,7463
+non-commodity country-years dropped by flags (in analysis sample),207
+names: never observing openness,Burundi; Barbados; Dominica; Grenada; Jamaica; St. Kitts and Nevis; Liberia; St. Lucia; Myanmar; Nigeria; Trinidad and Tobago; Tuvalu; St. Vincent and the Grenadines
