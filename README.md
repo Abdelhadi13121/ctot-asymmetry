@@ -2,7 +2,7 @@
 
 Data and code that reproduce every table and figure of
 
-> Benghalem, A. and Benbouziane, M. (2026). Do commodity busts hurt more than booms help? Annual changes, persistent episodes and inference. Submitted to *Open Economies Review*.
+> Benghalem, A. and Benbouziane, M. (2026).Reassessing the Bust–Boom Asymmetry in Commodity Terms of Trade: Measurement, Persistence and Inference
 
 Contact: Abdelhadi Benghalem (corresponding author), University Center of Maghnia, Tlemcen, Algeria (a.benghalem@cu-maghnia.dz). Co-author: Mohamed Benbouziane, Abou Bekr Belkaid University of Tlemcen, Algeria (mohamed.benbouziane@univ-tlemcen.dz).
 
