@@ -1,4 +1,4 @@
-# Do commodity busts hurt more than booms help? Replication files
+# Reassessing the Bust–Boom Asymmetry in Commodity Terms of Trade: Measurement, Persistence and Inference. Replication files
 
 Data and code that reproduce every table and figure of
 
