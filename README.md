@@ -15,6 +15,7 @@ data/      panel_ctot_weights_1975_2024.csv   country-year panel used in all est
 code/      00_master.R                        Tables 2-5 and 7-10, Figures 1-4
            01_descriptives.R                  Table 1
            02_dembele_replication.R           Table 6
+           03_episode_influence.R             Section 5.3: leave-one-country-out, collapse periods, prospective dating
 output/    results of the final run (CSV tables, PNG figures, run.log, settings_log.txt)
 ```
 
@@ -36,6 +37,7 @@ R 4.3 with `data.table` (1.14.10), `sandwich` (3.1.0) and `ggplot2` (3.4.4). Run
 Rscript code/00_master.R            # about 80 minutes with the cached simulations
 Rscript code/01_descriptives.R
 Rscript code/02_dembele_replication.R
+Rscript code/03_episode_influence.R    # about 2 minutes
 ```
 
 Results are written to `output/`. Seeds are fixed in each script. Two simulations are stored as caches in `output/` (`T4_cache_*.rds`, Table 3; `T10c_cache_*.rds`, size check of Section 5.1); delete them to rerun the simulations, which takes several hours.
@@ -56,7 +58,7 @@ Results are written to `output/`. Seeds are fixed in each script. Two simulation
 | Table 10 | `T6b_asymmetry_alternatives.csv`, `T7_noncommodity.csv` |
 | Figure 2 | `T3_specification_curve.csv` |
 | Figure 4 | `T6c_event_path.csv` |
-| Text, Sections 5–6 | `T8_dembele_replication.csv`, `T8b_event_overlap.csv`, `T10b_episode_variants.csv`, `T10d_episode_events.csv`, `T11_size_lp.csv`, `T9_leave_one_out.csv`, `T2b_residual_CD.csv`, `T1c_shock_tails.csv` |
+| Text, Sections 5–6 | `T8_dembele_replication.csv`, `T8b_event_overlap.csv`, `T10b_episode_variants.csv`, `T10d_episode_events.csv`, `T11_size_lp.csv`, `T13_episode_influence.csv`, `T9_leave_one_out.csv`, `T2b_residual_CD.csv`, `T1c_shock_tails.csv` |
 
 ## License
 
